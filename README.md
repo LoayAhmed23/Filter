@@ -1,0 +1,1 @@
+=CRs!$B$31:INDEX(CRs!$31:$31,1,COUNTA(CRs!$B$31:$XFD$31)+1)
